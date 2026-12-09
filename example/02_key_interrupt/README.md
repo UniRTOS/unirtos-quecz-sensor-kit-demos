@@ -44,9 +44,9 @@ vcc和电阻都在芯片内部，当按键断开时，流过电阻的电流称�
 
 ```
 # 拉取示例仓库
-unirtos-cli new -r unirtos-quecduino-sensor-kit-demos
+unirtos-cli new -r unirtos-quecz-sensor-kit-demos
 # 进入该项目
-cd unirtos-quecduino-sensor-kit-demos-1.0.0/example/02_key_interrupt
+cd unirtos-quecz-sensor-kit-demos-1.0.0/example/02_key_interrupt
 ```
 
 ### 3. 项目结构

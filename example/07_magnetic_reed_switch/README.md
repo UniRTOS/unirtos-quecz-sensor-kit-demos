@@ -11,7 +11,7 @@ KY-025是一款基于**磁簧开关（Reed Switch，又称干簧管）**原理�
 - **双重信号输出**：模块同时提供数字量（DO）和模拟量（AO）两种输出接口，既能做简单的开关判断，也能感知磁场强度的相对变化。
 - **灵敏度可调**：板载精密电位器（微调旋钮），可以根据实际应用场景旋转调节传感器的探测距离和触发灵敏度。
 - **直观的工作指示**：配有电源指示灯和工作状态LED，当检测到磁场触发时，板载LED会亮起，方便调试与观察。
-- **宽电压兼容**：通常支持3.3V至5V的宽电压供电，能够完美适配Arduino、STM32以及你手中的QuecDuino等各类主流单片机开发板。
+- **宽电压兼容**：通常支持3.3V至5V的宽电压供电，能够完美适配Arduino、STM32以及你手中的QuecZ等各类主流单片机开发板。
 
 ## **引脚说明与接线**
 
@@ -44,9 +44,9 @@ KY-025模块通常引出4个标准引脚，具体的定义如下：
 
 ```
 # 拉取示例仓库
-unirtos-cli new -r unirtos-quecduino-sensor-kit-demos
+unirtos-cli new -r unirtos-quecz-sensor-kit-demos
 # 进入该项目
-cd unirtos-quecduino-sensor-kit-demos-1.0.0/example/07_magnetic_reed_switch
+cd unirtos-quecz-sensor-kit-demos-1.0.0/example/07_magnetic_reed_switch
 ```
 
 ### 3. 项目结构

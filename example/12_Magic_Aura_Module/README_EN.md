@@ -31,9 +31,9 @@ Refer to [UNIRTOS Quick Start](https://docs.quectel.com/zh/UniRTOS/UniRTOS%E6%96
 
 ```
 # Clone the example repository
-unirtos-cli new -r unirtos-quecduino-sensor-kit-demos
+unirtos-cli new -r unirtos-quecz-sensor-kit-demos
 # Enter the project
-cd unirtos-quecduino-sensor-kit-demos-1.0.0/example/12_Magic_Aura_Module
+cd unirtos-quecz-sensor-kit-demos-1.0.0/example/12_Magic_Aura_Module
 ```
 
 ### 3. Project Structure

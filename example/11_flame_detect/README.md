@@ -31,9 +31,9 @@ KY-026 火焰检测模块可感知特定波段的火焰光信号，常用于火�
 
 ```
 # 拉取示例仓库
-unirtos-cli new -r unirtos-quecduino-sensor-kit-demos
+unirtos-cli new -r unirtos-quecz-sensor-kit-demos
 # 进入该项目
-cd unirtos-quecduino-sensor-kit-demos-1.0.0/example/11_flame_detect
+cd unirtos-quecz-sensor-kit-demos-1.0.0/example/11_flame_detect
 ```
 
 ### 3. 项目结构

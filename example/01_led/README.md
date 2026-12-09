@@ -40,9 +40,9 @@ LED 具有单向导通特性。左侧为正极，右侧为负极，当正负极�
 
 ```
 # 拉取示例仓库
-unirtos-cli new -r unirtos-quecduino-sensor-kit-demos
+unirtos-cli new -r unirtos-quecz-sensor-kit-demos
 # 进入该项目
-cd unirtos-quecduino-sensor-kit-demos-1.0.0/example/01_led
+cd unirtos-quecz-sensor-kit-demos-1.0.0/example/01_led
 ```
 
 ### 3. 项目结构

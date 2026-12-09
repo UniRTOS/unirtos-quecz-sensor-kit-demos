@@ -33,9 +33,9 @@ LED引脚共地，当正负极形成电压差时，LED点亮，所以高电平LE
 
 ```
 # 拉取示例仓库
-unirtos-cli new -r unirtos-quecduino-sensor-kit-demos
+unirtos-cli new -r unirtos-quecz-sensor-kit-demos
 # 进入该项目
-cd unirtos-quecduino-sensor-kit-demos-1.0.0/example/03_rgb_led
+cd unirtos-quecz-sensor-kit-demos-1.0.0/example/03_rgb_led
 ```
 
 ### 3. 项目结构

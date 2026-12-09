@@ -1,12 +1,12 @@
-# QuecDuino Starter Sensor Experiment Kit
+# QuecZ Starter Sensor Experiment Kit
 
 ### Product Introduction
 
 ![](media/俯视图.jpg)
 
-This starter kit combines the EG800Z series QuecDuino development board with more than twenty sensors and actuators.
+This starter kit combines the EG800Z series QuecZ development board with more than twenty sensors and actuators.
 
-The QuecDuino Starter Sensor Experiment Kit is an all-in-one development platform designed for beginners, makers, and educational use. It inherits the ease of use of the Arduino open-source hardware ecosystem and integrates Quectel's cellular connectivity technology, making it easier to turn IoT ideas into working products without complex setup.
+The QuecZ Starter Sensor Experiment Kit is an all-in-one development platform designed for beginners, makers, and educational use. It inherits the ease of use of the Arduino open-source hardware ecosystem and integrates Quectel's cellular connectivity technology, making it easier to turn IoT ideas into working products without complex setup.
 
 Product features:
 
@@ -14,7 +14,7 @@ Product features:
 - Industrial-grade stability: Built on a Quectel industrial-grade module, it supports a wide operating temperature range from -35 degrees C to 85 degrees C, making it suitable for both learning and industrial prototype validation.
 - Rich sensor ecosystem: The kit includes dozens of sensor peripherals for learning and experimentation, with hardware combinations that map well to real IoT development scenarios.
 
-> This repository contains UniRTOS-based demo projects for the QuecDuino Starter Sensor Experiment Kit.
+> This repository contains UniRTOS-based demo projects for the QuecZ Starter Sensor Experiment Kit.
 >
 > For more information about development on the UniRTOS platform, visit the [UniRTOS Documentation Center](https://www.quectel.com.cn/unirtos/docs?docs_page=index.html).
 

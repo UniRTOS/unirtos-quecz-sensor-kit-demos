@@ -54,9 +54,9 @@ HC-SR04 的工作流程由 “触发信号” 启动，通过 “回响信号”
 
 ```
 # 拉取示例仓库
-unirtos-cli new -r unirtos-quecduino-sensor-kit-demos
+unirtos-cli new -r unirtos-quecz-sensor-kit-demos
 # 进入该项目
-cd unirtos-quecduino-sensor-kit-demos-1.0.0/example/14_Ultrasonic_module
+cd unirtos-quecz-sensor-kit-demos-1.0.0/example/14_Ultrasonic_module
 ```
 
 ### 3. 项目结构

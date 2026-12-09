@@ -28,9 +28,9 @@ Water Sensor水位传感器能够监测水位。该模块主要是利用三极�
 
 ```
 # 拉取示例仓库
-unirtos-cli new -r unirtos-quecduino-sensor-kit-demos
+unirtos-cli new -r unirtos-quecz-sensor-kit-demos
 # 进入该项目
-cd unirtos-quecduino-sensor-kit-demos-1.0.0/example/06_water_level_detect
+cd unirtos-quecz-sensor-kit-demos-1.0.0/example/06_water_level_detect
 ```
 
 ### 3. 项目结构

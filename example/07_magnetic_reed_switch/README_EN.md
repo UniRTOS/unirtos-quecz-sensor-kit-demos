@@ -11,7 +11,7 @@ Due to its simple structure, high sensitivity, and non-contact trigger capabilit
 - **Dual Signal Output**: The module provides both digital (DO) and analog (AO) output interfaces simultaneously, enabling both simple on/off judgment and sensing of relative magnetic field strength changes.
 - **Adjustable Sensitivity**: On-board precision potentiometer (fine-tuning knob) allows rotation to adjust sensor detection distance and trigger sensitivity according to actual application scenarios.
 - **Intuitive Work Indicator**: Equipped with power indicator and work status LED. When magnetic field is detected and triggers, the on-board LED lights up, facilitating debugging and observation.
-- **Wide Voltage Compatibility**: Usually supports wide voltage supply from 3.3V to 5V, perfectly compatible with Arduino, STM32, QuecDuino, and other mainstream single-chip microcontroller development boards.
+- **Wide Voltage Compatibility**: Usually supports wide voltage supply from 3.3V to 5V, perfectly compatible with Arduino, STM32, QuecZ, and other mainstream single-chip microcontroller development boards.
 
 ## **Pin Description and Wiring**
 
@@ -44,9 +44,9 @@ Refer to the [UNIRTOS Quick Start](https://docs.quectel.com/zh/UniRTOS/UniRTOS%E
 
 ```
 # Retrieve the example repository
-unirtos-cli new -r unirtos-quecduino-sensor-kit-demos
+unirtos-cli new -r unirtos-quecz-sensor-kit-demos
 # Enter the project
-cd unirtos-quecduino-sensor-kit-demos-1.0.0/example/07_magnetic_reed_switch
+cd unirtos-quecz-sensor-kit-demos-1.0.0/example/07_magnetic_reed_switch
 ```
 
 ### 3. Project Structure

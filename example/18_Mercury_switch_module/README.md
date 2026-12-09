@@ -28,9 +28,9 @@
 
 ```
 # 拉取示例仓库
-unirtos-cli new -r unirtos-quecduino-sensor-kit-demos
+unirtos-cli new -r unirtos-quecz-sensor-kit-demos
 # 进入该项目
-cd unirtos-quecduino-sensor-kit-demos-1.0.0/example/18_Mercury_switch_module
+cd unirtos-quecz-sensor-kit-demos-1.0.0/example/18_Mercury_switch_module
 ```
 
 ### 3. 项目结构

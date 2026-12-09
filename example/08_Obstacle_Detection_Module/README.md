@@ -34,9 +34,9 @@ KY-032 障碍物检测模块是红外反射式数字检测器件，也叫红外�
 
 ```
 # 拉取示例仓库
-unirtos-cli new -r unirtos-quecduino-sensor-kit-demos
+unirtos-cli new -r unirtos-quecz-sensor-kit-demos
 # 进入该项目
-cd unirtos-quecduino-sensor-kit-demos-1.0.0/example/08_Obstacle_Detection_Module
+cd unirtos-quecz-sensor-kit-demos-1.0.0/example/08_Obstacle_Detection_Module
 ```
 
 ### 3. 项目结构
