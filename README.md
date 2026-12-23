@@ -42,6 +42,15 @@ Product features:
 | 18 | [Mercury Switch Module (KY-017)](example/18_Mercury_switch_module/README_EN.md) | Mercury switch module commonly used for tilt alarms, anti-tip protection, posture detection, and trigger control. |
 | 19 | [Temperature & Humidity Sensor (AHT20)](example/19_temperature_and_humidity_sensor/README_EN.md) | Temperature and humidity sensor module equipped with humidity-sensitive and thermal-sensitive elements for measuring environmental temperature and humidity. |
 | 20 | [Analog Piezoelectric Vibration Sensor](example/20_piezo_vibration_sensor/README_EN.md) | Analog piezoelectric ceramic vibration sensor module for detecting vibration, impact, or sound waves by outputting a corresponding analog signal under pressure or vibration. |
+| 21 | [Temperature & Humidity Comfort Indicator](example/21_aht_light/README_EN.md) | Combines an AHT20 sensor with an RGB LED, using colors and blinking patterns to indicate normal readings, temperature and humidity limits exceeded, and sensor faults. |
+| 22 | [Environmental Safety Monitor](example/22_environmental_safety/README_EN.md) | Combines a flame sensor, AHT20, buzzer, and RGB LED for environmental safety monitoring, graded alerts, and fault reporting. |
+| 23 | [Interactive Touch Counter](example/23_interactive_timer/README_EN.md) | Combines a touch module, single-digit display, buzzer, and RGB LED for touch counting, ones-digit display, and audiovisual feedback. Holding the touch input does not repeat the count. |
+| 24 | [Touch-Controlled Laser](example/24_laser/README_EN.md) | Enables laser output while the touch input is held and disables it on release. The current mode uses touch control only; the infrared obstacle module is diagnostic and does not control the output. |
+| 25 | [Door & Proximity Alarm](example/25_security/README_EN.md) | Combines a door contact, infrared obstacle module, and buzzer for a door access alarm with independently debounced inputs and automatic clearing when normal conditions return. |
+| 26 | [Infrared & Ultrasonic Obstacle Alarm](example/26_smart_avoidance/README_EN.md) | Combines infrared obstacle detection and ultrasonic ranging. The buzzer and RGB LED indicate an obstacle only when infrared detection is active and the current valid distance is below 200 mm. |
+| 27 | [Smart Touch Night Light](example/27_smart_light/README_EN.md) | Combines a photoresistor, touch module, and LED for a touch-toggle night light in dark conditions, with automatic shutoff in bright conditions and no repeated toggling while held. |
+| 28 | [Tilt & Topple Alarm](example/28_tilt_alarm/README_EN.md) | Combines a tilt switch, mercury switch, buzzer, and LED for graded tilt and topple alerts that clear automatically when normal posture returns. |
+| 29 | [Water Level & Tilt Alert](example/29_water_protect/README_EN.md) | Combines a water level sensor, tilt switch, and buzzer. High water produces a serial notification, high water with tilt triggers rapid beeping, and input faults trigger slow beeping. |
 
 # EG800Z Duino Development Board Firmware Flashing and Usage Guide
 
