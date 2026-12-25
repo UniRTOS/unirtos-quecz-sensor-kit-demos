@@ -42,15 +42,15 @@ QuecZ入门级传感器实验套件，是专为初学者、创客及教育领域
 | 18   | [Mercury Switch Module (KY-017)](example/18_Mercury_switch_module/README.md) | 水银开关模块，常用于倾斜报警、防倒保护、姿态检测、触发控制场景。 |
 | 19   | [Temperature & Humidity Sensor (AHT20)](example/19_temperature_and_humidity_sensor/README.md) | 温湿度传感器作为常见的传感器之一，是一种装有湿敏和热敏元件，能够用来测量温度和湿度的传感器装置。 |
 | 20   | [Analog Piezoelectric Vibration Sensor](example/20_piezo_vibration_sensor/README.md) | 模拟压电陶瓷震动传感器是一款用于检测振动、碰撞或者声波的传感器模块。它使用压电陶瓷技术，能够在受到压力或震动时输出相应的模拟信号。 |
-| 21   | [Temperature & Humidity Comfort Indicator](example/21_aht_light/README.md) | 结合 AHT20 与 RGB LED，通过不同颜色和闪烁灯效指示温湿度正常、超限及传感器故障状态。 |
-| 22   | [Environmental Safety Monitor](example/22_environmental_safety/README.md) | 结合火焰传感器、AHT20、蜂鸣器与 RGB LED，实现环境安全监测、分级提示及故障状态报告。 |
-| 23   | [Interactive Touch Counter](example/23_interactive_timer/README.md) | 结合触摸模块、单位数码管、蜂鸣器与 RGB LED，实现触摸计数、个位数字显示及声光反馈，持续触摸不会重复计数。 |
-| 24   | [Touch-Controlled Laser](example/24_laser/README.md) | 通过触摸模块控制激光输出，持续触摸时开启、释放后关闭；当前仅触摸控制，红外避障模块仅用于诊断，不参与开关控制。 |
-| 25   | [Door & Proximity Alarm](example/25_security/README.md) | 结合门磁、红外避障模块与蜂鸣器，实现门禁状态联动报警，两路输入独立去抖，恢复正常后自动解除报警。 |
-| 26   | [Infrared & Ultrasonic Obstacle Alarm](example/26_smart_avoidance/README.md) | 联合红外避障与超声波测距，仅在红外触发且本轮有效距离小于 200mm 时，通过蜂鸣器与 RGB LED 提示障碍状态。 |
-| 27   | [Smart Touch Night Light](example/27_smart_light/README.md) | 结合光敏电阻、触摸模块与 LED，实现暗环境下触摸切换夜灯，亮环境自动关闭，持续触摸不会重复切换。 |
-| 28   | [Tilt & Topple Alarm](example/28_tilt_alarm/README.md) | 联合倾斜开关、水银开关、蜂鸣器与 LED，实现倾斜和倾倒状态的分级提示，姿态恢复正常后自动解除报警。 |
-| 29   | [Water Level & Tilt Alert](example/29_water_protect/README.md) | 结合水位传感器、倾斜开关与蜂鸣器，水位高时输出串口提示，水位高且倾斜时快速蜂鸣，输入故障时慢速蜂鸣。 |
+| 21   | [Temperature & Humidity Comfort Indicator](example/21_aht_light/README.md) | 温湿度舒适指示灯，直观查看室内环境状态：正常时亮绿灯，温度偏高亮红灯，湿度偏高亮蓝灯，同时超限或传感器故障时以不同闪烁灯效提示。 |
+| 22   | [Environmental Safety Monitor](example/22_environmental_safety/README.md) | 环境安全监测小项目，持续关注火焰信号及温湿度变化，通过分级声光提示呈现异常情况，并报告传感器故障，演示多种环境信息的综合判断。 |
+| 23   | [Interactive Touch Counter](example/23_interactive_timer/README.md) | 交互式触摸计数器，每次有效触摸使总数加一，并伴随提示音和灯光变色；数码管显示总数的个位，持续按住不会连加，适合体验事件计数与即时反馈。 |
+| 24   | [Touch-Controlled Laser](example/24_laser/README.md) | 制作一个按住发光、松手关闭的触摸式激光控制演示，体验触摸输入对输出的实时控制。当前仅由触摸决定开关状态，不提供障碍物遮挡保护。 |
+| 25   | [Door & Proximity Alarm](example/25_security/README.md) | 门磁与接近联动报警演示，监测门禁相关状态并以蜂鸣提示异常；状态恢复正常后自动解除报警，适合学习门口监测与输入联动逻辑。 |
+| 26   | [Infrared & Ultrasonic Obstacle Alarm](example/26_smart_avoidance/README.md) | 近距离障碍物预警演示，当红外检测到障碍物且本轮有效测距小于 200mm 时发出声光提示，体验双重条件确认的报警逻辑，不涉及车辆运动控制。 |
+| 27   | [Smart Touch Night Light](example/27_smart_light/README.md) | 智能触摸夜灯，在暗处触摸一次开灯、再次触摸关灯，环境变亮后自动熄灭；持续按住不会反复切换，演示环境感知与手动控制相结合的照明体验。 |
+| 28   | [Tilt & Topple Alarm](example/28_tilt_alarm/README.md) | 物体姿态异常报警演示，区分倾斜与倾倒状态并给出分级声光提示，恢复正常姿态后自动解除报警，适合学习防倾倒监测逻辑，不测量具体角度。 |
+| 29   | [Water Level & Tilt Alert](example/29_water_protect/README.md) | 水位与倾斜状态提示演示：水位偏高时输出串口提醒，同时发生倾斜时快速蜂鸣，输入故障时慢速蜂鸣，帮助理解多条件预警逻辑，不执行排水或断电操作。 |
 
 # EG800Z Duino 开发板固件烧录&使用指导
 
